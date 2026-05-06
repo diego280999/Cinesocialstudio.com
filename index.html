@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineSocial Agency</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- VIDEO DE FONDO -->
+    <video autoplay muted loop id="bg-video">
+        <source src="https://cdn.coverr.co/videos/coverr-a-man-filming-the-city-1080p.mp4" type="video/mp4">
+    </video>
+
+    <!-- HERO -->
+    <header class="hero reveal">
+        <h1>CineSocial Agency</h1>
+        <p>Tu negocio, con calidad de cine.</p>
+        <a href="#contacto" class="btn">Quiero contenido</a>
+    </header>
+
+    <!-- SERVICIOS -->
+    <section class="servicios reveal">
+        <h2>Servicios</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Videos Cinemáticos</h3>
+                <p>Contenido corto estilo TikTok/Reels con calidad profesional.</p>
+            </div>
+            <div class="card">
+                <h3>Imágenes Profesionales</h3>
+                <p>Flyers, promos, branding y contenido visual para redes.</p>
+            </div>
+            <div class="card">
+                <h3>Gestión de Redes</h3>
+                <p>Publicaciones, estrategia y crecimiento mensual.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PORTAFOLIO -->
+    <section class="portafolio reveal">
+        <h2>Portafolio</h2>
+        <p>Ejemplos de contenido creado con IA</p>
+        <div class="grid">
+            <div class="item">Imagen 1</div>
+            <div class="item">Imagen 2</div>
+            <div class="item">Imagen 3</div>
+            <div class="item">Video 1</div>
+            <div class="item">Video 2</div>
+            <div class="item">Video 3</div>
+        </div>
+    </section>
+
+    <!-- PRECIOS -->
+    <section class="precios reveal">
+        <h2>Planes</h2>
+        <div class="grid">
+            <div class="plan">
+                <h3>Básico</h3>
+                <p class="precio">$49/mes</p>
+                <p>5 imágenes + 1 video semanal</p>
+            </div>
+            <div class="plan destacado">
+                <h3>Pro</h3>
+                <p class="precio">$99/mes</p>
+                <p>10 imágenes + 3 videos semanales</p>
+            </div>
+            <div class="plan">
+                <h3>Premium</h3>
+                <p class="precio">$199/mes</p>
+                <p>Contenido ilimitado + manejo de redes</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="contacto reveal">
+        <h2>Contacto</h2>
+        <p>Escríbeme por WhatsApp para empezar</p>
+        <a class="btn" href="https://wa.me/18325865035" target="_blank">Enviar mensaje</a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="reveal">
+        <p>© 2026 CineSocial Agency — Creado por ROBLES</p>
+    </footer>
+
+    <!-- SCRIPT ANIMACIONES -->
+    <script>
+        const reveals = document.querySelectorAll('.reveal');
+
+        function revealOnScroll() {
+            for (let i = 0; i < reveals.length; i++) {
+                const windowHeight = window.innerHeight;
+                const elementTop = reveals[i].getBoundingClientRect().top;
+
+                if (elementTop < windowHeight - 100) {
+                    reveals[i].classList.add('active');
+                }
+            }
+        }
+
+        window.addEventListener('scroll', revealOnScroll);
+        revealOnScroll();
+    </script>
+
+</body>
+</html>
